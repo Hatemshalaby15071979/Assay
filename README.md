@@ -16,14 +16,15 @@ auditors and verifiers on operational floors.
 </div>
 
 
+
 <!-- badges:start -->
 
 [![CI](https://github.com/Hatemshalaby15071979/Assay/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Assay/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Assay)](https://github.com/Hatemshalaby15071979/Assay/commits/master)
-![status](https://img.shields.io/badge/ci-failure-red?label=failure%20(2026-12-09))
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-*Measured 2026-12-10 — CI **failure**; head `4346250` (2026-12-09); Python.*
+*Measured 2026-12-10 — CI **success**; head `ad29de9` (2026-12-09); Python.*
 
 <!-- No static test or coverage count is shown here: a frozen
      number decays silently. Run the suite for a current figure;
