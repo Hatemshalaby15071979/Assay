@@ -6,9 +6,19 @@
 # Assay
 
 
+Assay checks a spreadsheet (Excel or CSV) against checks you write in plain English,
+and hands back a report you can stand behind — what passed, what failed, and exactly
+which rows are the proof. It runs entirely offline, on your own machine. Built for
+auditors and verifiers on operational floors.
+
+*by Helix Solutions*
+
+</div>
+
+
 <!-- badges:start -->
 
-[![CI](https://github.com/Hatemshalaby15071979/Assay/actions/workflows/.github/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Assay/actions)
+[![CI](https://github.com/Hatemshalaby15071979/Assay/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Assay/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Assay)](https://github.com/Hatemshalaby15071979/Assay/commits/master)
 ![status](https://img.shields.io/badge/ci-failure-red?label=failure%20(2026-12-09))
@@ -19,15 +29,6 @@
      number decays silently. Run the suite for a current figure;
      the CI badge above is the live status. -->
 <!-- badges:end -->
-
-Assay checks a spreadsheet (Excel or CSV) against checks you write in plain English,
-and hands back a report you can stand behind — what passed, what failed, and exactly
-which rows are the proof. It runs entirely offline, on your own machine. Built for
-auditors and verifiers on operational floors.
-
-*by Helix Solutions*
-
-</div>
 
 ## What this is and why it's here
 
