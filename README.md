@@ -5,6 +5,21 @@
 
 # Assay
 
+
+<!-- badges:start -->
+
+[![CI](https://github.com/Hatemshalaby15071979/Assay/actions/workflows/Scheduled/badge.svg)](https://github.com/Hatemshalaby15071979/Assay/actions)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Assay)](https://github.com/Hatemshalaby15071979/Assay/commits/master)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-11-27))
+
+*Measured 2026-12-10 — CI **success**; head `9230216` (2026-11-27); Python.*
+
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
+<!-- badges:end -->
+
 Assay checks a spreadsheet (Excel or CSV) against checks you write in plain English,
 and hands back a report you can stand behind — what passed, what failed, and exactly
 which rows are the proof. It runs entirely offline, on your own machine. Built for
